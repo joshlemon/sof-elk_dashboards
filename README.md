@@ -8,6 +8,7 @@ A lot of these Dashboards were developed from performing Cloud log analysis, but
 *These dasboards are for the current version of SOF-ELK using the [Elastic Common Schema (ECS)](https://www.elastic.co/guide/en/ecs/current/ecs-reference.html)*
 
 * [Microsoft 365 UAL Dashboard](/dashboards%2FM365-Dashboard.ndjson)
+* [Google Workspace Dashboard](/dashboards/GWS%20Dashboard.ndjson)
 * [AWS Kubernetes Dasboard](/dashboards/AWS%20K8%20Dashboard.ndjson)
 
 ## Pre-ECS Dashboards (Older SOF-ELK)
